@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio Dra. Melisa Cordova</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+    <h1>Dra. Melisa Cordova</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#especialistas">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="tienda.html">Tienda</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+    <div class="hero-container">
+        <div class="hero-text">
+            <span class="badge">PROFESIONALES EN ESTÉTICA Y BIENESTAR</span>
+            <h1>
+                Cuidado profesional de tu piel
+                <br>
+                <span>y bienestar integral</span>
+            </h1>
+            <p>
+                Ofrecemos tratamientos de medicina estética, cosmetología y terapias
+                corporales con un enfoque integral, priorizando resultados naturales y
+                personalizados para cada paciente.
+            </p>
+            <div class="hero-buttons">
+                <a href="#especialistas" class="btn-primary">ESPECIALISTAS</a>
+                <a href="#contacto" class="btn-secondary">SOLICITAR TURNO</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-img-placeholder"><img src="image/portada.jpeg" alt="portada" class="hero-img-placeholder"></div>
+
+            <div class="hero-card">
+                <strong>Salud & Estética</strong>
+                <p>Tratamientos personalizados para el cuidado de tu piel y bienestar.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TIENDA -->
+<section id="tienda" class="tienda">
+    <h2>Nuestros productos</h2>
+    <div class="tienda-container">
+        <div class="tienda-info">
+            <a href="tienda.html" class="btn-primary">Ir a tienda</a>
+        </div>    
+    </div>
+</section>
+
+<!-- ESPECIALISTAS -->
+<section id="especialistas" class="especialistas">
+    <h2>Nuestros Especialistas</h2>
+    <div class="especialistas-container">
+        <!-- ESPECIALISTA 1 -->
+        <div class="especialista-card">
+            <div class="especialista-img"></div>
+            <div class="especialista-info">
+                <h3>Melisa Córdova</h3>
+                <h4>MÉDICA ESPECIALISTA EN MEDICINA ESTÉTICA</h4>
+                <p>
+                    Enfocada en tratamientos de prevención y resultados naturales,
+                    con un abordaje integral orientado a mejorar la calidad de la piel
+                    y realzar la belleza de cada paciente.
+                    Formación en la Universidad Austral y en SAEME (UBA).
+                </p>
+                <a href="#especialistas">VER PERFIL Y SERVICIOS →</a>
+            </div>
+        </div>
+        <!-- ESPECIALISTA 2 -->
+        <div class="especialista-card">
+            <div class="especialista-img"></div>
+            <div class="especialista-info">
+                <h3>Mariana Troncoso</h3>
+                <h4>DERMATOCOSMIATRA Y COSMETÓLOGA</h4>
+                <p>
+                    Especialista en el cuidado integral de la piel, con amplia experiencia
+                    en tratamientos cosmetológicos. Formación en diseño de mirada,
+                    lifting de pestañas y laminado de cejas.
+                </p>
+                <a href="#especialistas">VER PERFIL Y SERVICIOS →</a>
+            </div>
+        </div>
+        <!-- ESPECIALISTA 3 -->
+        <div class="especialista-card">
+            <div class="especialista-img"></div>
+
+            <div class="especialista-info">
+                <h3>Solange Sandoval</h3>
+                <h4>MASAJISTA, COSMETÓLOGA Y ESTETICISTA</h4>
+                <p>
+                    Especializada en terapias manuales orientadas al bienestar y la relajación.
+                    Realiza masajes relajantes, descontracturantes, con piedras calientes
+                    y drenaje linfático manual.
+                </p>
+                <a href="#especialistas">VER PERFIL Y SERVICIOS →</a>
+            </div>
+        </div>
+        <!-- ESPECIALISTA 4 -->
+        <div class="especialista-card">
+            <div class="especialista-img"></div>
+            <div class="especialista-info">
+                <h3>Teo Barilaro</h3>
+                <h4>DERMATOLOGÍA CLÍNICA</h4>
+                <p>
+                    Enfoque integral en dermatología clínica para el diagnóstico, tratamiento y prevención 
+                   de enfermedades de la piel, cabello y uñas. Atención personalizada de patologías frecuentes 
+                   como acné, rosácea, psoriasis y dermatitis atópica, así como control de lunares y prevención 
+                   del cáncer de piel. Un abordaje basado en la evidencia y orientado a preservar tu salud 
+                   dermatológica en todas las etapas de la vida.
+                </p>
+                <a href="#especialistas">VER PERFIL Y SERVICIOS →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO DE CONSULTA -->
+<section id="consulta" class="consulta">
+    <div class="consulta-container">
+        <div class="consulta-info">
+            <h2>Solicitá una consulta personalizada</h2>
+            <p>
+                Completá el formulario y nos pondremos en contacto para asesorarte
+                sobre el tratamiento más adecuado según tus necesidades.
+            </p>
+            <ul>
+                <li>✓ Asesoramiento personalizado</li>
+                <li>✓ Evaluación profesional</li>
+                <li>✓ Respuesta a la brevedad</li>
+            </ul>
+        </div>
+        <div class="consulta-form">
+            <form>
+                <div class="form-group">
+                    <label for="nombre">Nombre y Apellido</label>
+                    <input type="text" id="nombre" placeholder="Ingrese su nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" placeholder="11 1234 5678" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" placeholder="correo@ejemplo.com">
+                </div>
+                <div class="form-group">
+                    <label for="servicio">Servicio de Interés</label>
+                    <select id="servicio" required>
+                        <option value="">Seleccione un servicio</option>
+                        <option>Limpieza Facial Profunda</option>
+                        <option>Dermaplaning</option>
+                        <option>Peelings</option>
+                        <option>Radiofrecuencia</option>
+                        <option>Laser Neat Cell</option>
+                        <option>Terapia de Inducción al Colágeno</option>
+                        <option>PDRN Bioestimulador</option>
+                        <option>Limpieza de Espalda</option>
+                        <option>Tratamiento de Ojeras</option>
+                        <option>Tratamiento para Celulitis</option>
+                        <option>Lipólisis Química</option>
+                        <option>HIFU VMAX</option>
+                        <option>Mesoterapia Facial</option>
+                        <option>Mesoterapia Capilar</option>
+                        <option>Mesoterapia Corporal</option>
+                        <option>Plasma Rico en Plaquetas</option>
+                        <option>Exosomas</option>
+                        <option>Toxina Botulínica</option>
+                        <option>Consulta Dermatológica</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Consulta</label>
+                    <textarea
+                        id="mensaje"
+                        rows="5"
+                        placeholder="Contanos brevemente qué tratamiento te interesa o cuál es tu consulta.">
+                    </textarea>
+                </div>
+                <button type="submit" class="btn-primary">
+                    Enviar Consulta
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contacto-container">
+        <div class="contacto-info">
+            <p>📞 11 4917-4535</p>
+            <p>📍 Barrio Las Condes, Pilar</p>
+            <p>📷 @dra.melisacordova</p>
+            <a href="https://wa.me/5491149174535" class="btn-primary">Solicitar Turno</a>
+        </div>
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3289.96794414004!2d-58.884773800000005!3d-34.4529616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc9cf3afaa0ee3%3A0x673d6a8d35434fc3!2sBarrio%20Cerrado%20Las%20Condes!5e0!3m2!1ses-419!2sar!4v1783473306584!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Dra. Melisa Cordova - Medicina Estética</p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!--PROFE IGNORE ESTO-->
+
+<!-- SERVICIOS 
+<section id="servicios">
+    <h2>Nuestros Servicios</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Limpieza Facial Profunda</h3>
+            <p>Tratamiento personalizado con aparatología para una piel más sana y luminosa.</p>
+            <span>$50000</span>
+        </div>
+
+        <div class="card">
+            <h3>Dermaplaning</h3>
+            <p>Exfoliación mecánica con bisturí que mejora textura de la piel.</p>
+            <span>$55000</span>
+        </div>
+
+        <div class="card">
+            <h3>Peelings</h3>
+            <p>Tratamiento progresivo con ácidos para renovar la piel.</p>
+            <span>$60000 - $70000</span>
+        </div>
+
+        <div class="card">
+            <h3>Radiofrecuencia</h3>
+            <p>Tratamiento antiage que estimula el colágeno.</p>
+            <span>$60000</span>
+        </div>
+
+        <div class="card">
+            <h3>Laser Neat Cell</h3>
+            <p>Tratamiento despigmentante y antiage no invasivo.</p>
+            <span>$60000</span>
+        </div>
+
+        <div class="card">
+            <h3>Terapia de Inducción al Colágeno</h3>
+            <p>Microneedling que estimula colágeno y mejora la textura.</p>
+            <span>$80000</span>
+        </div>
+
+        <div class="card">
+            <h3>PDRN Bioestimulador</h3>
+            <p>Regeneración celular y mejora de la calidad de piel.</p>
+            <span>$95000</span>
+        </div>
+
+        <div class="card">
+            <h3>Limpieza de Espalda</h3>
+            <p>Eliminación de impurezas y prevención del acné corporal.</p>
+            <span>$60000</span>
+        </div>
+
+        <div class="card">
+            <h3>Tratamiento de Ojeras</h3>
+            <p>Mejora manchas, arrugas finas y aspecto fatigado.</p>
+            <span>$60000</span>
+        </div>
+
+        <div class="card">
+            <h3>Tratamiento Celulitis</h3>
+            <p>Combinación de tecnologías reductivas y drenaje.</p>
+            <span>$60000</span>
+        </div>
+
+        <div class="card">
+            <h3>Lipólisis Química</h3>
+            <p>Reducción de grasa localizada mediante fosfatidilcolina.</p>
+            <span>$70000</span>
+        </div>
+
+        <div class="card">
+            <h3>HIFU VMAX</h3>
+            <p>Ultrasonido de alta intensidad para lifting facial.</p>
+            <span>$75000+</span>
+        </div>
+
+        <div class="card">
+            <h3>Mesoterapia</h3>
+            <p>Aplicación de activos para hidratación y rejuvenecimiento.</p>
+            <span>$45000</span>
+        </div>
+
+        <div class="card">
+            <h3>Plasma Rico en Plaquetas</h3>
+            <p>Bioestimulación natural para regeneración de la piel.</p>
+            <span>$90000</span>
+        </div>
+
+        <div class="card">
+            <h3>Tratamiento Capilar</h3>
+            <p>Fortalecimiento capilar con PRP y mesoterapia.</p>
+            <span>$150000+</span>
+        </div>
+
+        <div class="card">
+            <h3>Exosomas</h3>
+            <p>Regeneración celular avanzada y rejuvenecimiento.</p>
+            <span>$90000 - $150000</span>
+        </div>
+
+        <div class="card">
+            <h3>Toxina Botulínica</h3>
+            <p>Eliminación de arrugas y tratamiento funcional.</p>
+            <span>$250000+</span>
+        </div>
+
+    </div>
+</section>
+-->
